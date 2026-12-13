@@ -1,0 +1,16 @@
+/data/
+/artifacts/
+/.venv/
+/.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+*.csv.gz
+*.parquet
+*.npy
+*.npz
+*.pt
+*.safetensors
